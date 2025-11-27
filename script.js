@@ -1,5 +1,11 @@
 // CHANGE THIS TO YOUR BACKEND TEAM'S URL
-const BACKEND_URL = "http://127.0.0.1:5000/detect";
+fetch('http://127.0.0.1:5000/predict', {
+    method: 'POST',
+    body: formData
+})
+.then(response => response.json())
+.then(data => console.log(data))
+.catch(error => console.error(error));
 
 // Elements
 const fileInput = document.getElementById("fileInput");
