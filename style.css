@@ -1,4 +1,6 @@
-/* General */
+/* -------------------------
+   GENERAL
+------------------------- */
 body {
   font-family: "Segoe UI", Arial, sans-serif;
   background-color: #f5f7fb;
@@ -27,6 +29,11 @@ header {
   background: white;
   color: #1e3a8a;
   font-weight: bold;
+  transition: 0.2s;
+}
+
+#themeToggle:hover {
+  background: #e5e7eb;
 }
 
 main {
@@ -36,9 +43,12 @@ main {
   padding: 25px;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
 }
 
-/* Upload Area */
+/* -------------------------
+   UPLOAD AREA
+------------------------- */
 .upload-area {
   border: 2px dashed #3b82f6;
   padding: 40px;
@@ -48,6 +58,7 @@ main {
   background-color: #eef2ff;
   cursor: pointer;
   transition: 0.2s;
+  text-align: center;
 }
 
 .upload-area.dragover {
@@ -59,7 +70,9 @@ input[type=file] {
   display: none;
 }
 
-/* Buttons */
+/* -------------------------
+   BUTTONS
+------------------------- */
 button {
   background-color: #2563eb;
   color: white;
@@ -69,13 +82,16 @@ button {
   font-size: 1em;
   border-radius: 6px;
   cursor: pointer;
+  transition: 0.2s;
 }
 
 button:hover {
   background-color: #1e40af;
 }
 
-/* Image Section */
+/* -------------------------
+   IMAGE SECTION
+------------------------- */
 .image-section {
   display: flex;
   justify-content: space-around;
@@ -93,9 +109,13 @@ img, canvas {
   max-width: 100%;
   border-radius: 10px;
   border: 1px solid #ccc;
+  display: block;
+  margin: 10px auto;
 }
 
-/* Zoom */
+/* -------------------------
+   ZOOM CONTAINER
+------------------------- */
 .zoom-container {
   overflow: scroll;
   height: 450px;
@@ -109,7 +129,9 @@ img, canvas {
   cursor: zoom-in;
 }
 
-/* Results */
+/* -------------------------
+   RESULTS LIST
+------------------------- */
 #resultsList {
   list-style: none;
   padding: 0;
@@ -136,7 +158,9 @@ img, canvas {
   border-radius: 4px;
 }
 
-/* Loader */
+/* -------------------------
+   LOADER
+------------------------- */
 .loader {
   border: 5px solid #ddd;
   border-top: 5px solid #2563eb;
@@ -151,7 +175,9 @@ img, canvas {
   100% { transform: rotate(360deg); }
 }
 
-/* Dark Mode */
+/* -------------------------
+   DARK MODE
+------------------------- */
 body.dark-mode {
   background-color: #0f172a;
   color: #e2e8f0;
@@ -174,4 +200,16 @@ body.dark-mode .upload-area {
 body.dark-mode #themeToggle {
   background: #cbd5e1;
   color: black;
+}
+
+/* -------------------------
+   RESPONSIVE
+------------------------- */
+@media (max-width: 768px) {
+  .image-section {
+    flex-direction: column;
+  }
+  .upload-area {
+    width: 95%;
+  }
 }
